@@ -1,0 +1,33 @@
+# ── Build outputs ──────────────────────────────
+obj/
+bin/*.exe
+bin/*.pdb
+bin/*.lib
+bin/*.exp
+bin/*.ilk
+
+# ── Visual Studio IDE files ────────────────────
+.vs/
+*.vcxproj.user
+*.aps
+*.ncb
+*.sdf
+*.opensdf
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.log
+ipch/
+
+# ── openFrameworks compiled libs (not yours) ──
+# These live in the shared OF root, not your project
+# If someone clones your repo they need their own OF install
+
+# ── OS junk ────────────────────────────────────
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# ── Keep bin/data assets (sounds, images, etc.) ─
+# bin/data is tracked — do NOT add it here
